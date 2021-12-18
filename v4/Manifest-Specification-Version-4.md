@@ -13,9 +13,6 @@ Manifest Specification
 
 
 
-# Manifest Specification Version 4
-
-
 ## File names and folder structure
 Manifests shall be added to the repository with the following folder structure:<br>
 `manifests / P / publisher / modid / main.yaml`
