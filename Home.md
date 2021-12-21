@@ -9,6 +9,7 @@ Welcome to the modget-manifests wiki!
 ## v4 info
 
 [The Manifest Specification Version 4](/ReviversMC/modget-manifests/wiki/Manifest-Specification-Version-4)
+[v4 manifest templates](/ReviversMC/modget-manifests/wiki/v4-manifest-templates)
 
 ### For maintainers
 
