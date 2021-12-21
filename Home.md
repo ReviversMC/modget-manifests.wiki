@@ -12,7 +12,7 @@ Welcome to the modget-manifests wiki!
 
 ### For maintainers
 
-
+[Checking a v4 pull request](/ReviversMC/modget-manifests/wiki/Checking-a-v4-pull-request)
 
 
 # v5.x info
