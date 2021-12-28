@@ -1,6 +1,8 @@
-# Welcome to the modget-manifests FAQ
+# FAQ
 
-### I want to contribute! Which manifest version should I target?
+_Welcome to the modget-manifests FAQ!_
 
-Always target the newest released manifest spec version, which is v4 at this time. <br>
+## I want to contribute! Which manifest version should I target?
+
+Always target the newest non alpha or beta manifest spec version, which is v4 at this time. <br>
 See [this page](/ReviversMC/modget-manifests/wiki/Making-v4-manifests) for instructions on adding a mod to the manifests.
