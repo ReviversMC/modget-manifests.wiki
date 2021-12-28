@@ -96,6 +96,8 @@ Version manifest template:
         url:
 ```
 
+__TIP:__ When updating a mod, copy the previous version's manifest and just modify what's changed. This way you save time because most fields will be already filled in! ___Be careful to modify what has changed!!___
+
 ### Step Three: Adding the mod to the lookup table
 
 Lookup table entry template:
