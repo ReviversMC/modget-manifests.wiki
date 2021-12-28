@@ -11,8 +11,6 @@ Welcome to the modget-manifests wiki!
 [The Manifest Specification Version 4](/ReviversMC/modget-manifests/wiki/Manifest-Specification-Version-4) <br>
 [v4 manifest templates](/ReviversMC/modget-manifests/wiki/v4-manifest-templates)
 
-[Adding a mod to the v4 manifests [WIP]](/ReviversMC/modget-manifests/wiki/Adding-a-mod-to-the-v4-manifests)
-
 [Making v4 manifests [WIP]](/ReviversMC/modget-manifests/wiki/Making-v4-manifests)
 
 ### For maintainers
