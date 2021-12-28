@@ -8,7 +8,7 @@ TODO
 
 ## Notes
 
-_NOTE:_ This file is a Work In Progress (WIP)!
+* This file is a Work In Progress (WIP)!
 
 ## Steps
 
@@ -96,7 +96,7 @@ Version manifest template:
 ```
 
 
-_NOTE:_ If two or more versions are for different Minecraft versions, but they have the same version number, then order them from the latest Minecraft version they support to the oldest Minecraft version they support.
+__NOTE:__ If two or more versions are for different Minecraft versions, but they have the same version number, then order them from the latest Minecraft version they support to the oldest Minecraft version they support.
 
 __TIP:__ When adding new versions, you can copy the previous version's manifest and just modify what has changed. This way you save time because most fields will be already filled in! ___Be careful to modify what has changed!!___
 
