@@ -2,14 +2,11 @@ _Read through everything before starting to make a manifest!_
 
 ## Terminology
 
-_mcVer_ = minecraft version <br>
-_mcVers_ = minecraft versions
+TODO
 
-## Notes (TOMOVE)
+## Notes (TOMOVE?)
 
 _NOTE:_ This file is a list of notes until we get to actually making the guide!
-
-_NOTE:_ If two or more versions are for different _mcVers_, but they have the same version number, then order them from the latest _mcVer_ they support to the oldest _mcVer_ they support.
 
 ## Steps
 
@@ -95,6 +92,9 @@ Version manifest template:
       - name:
         url:
 ```
+
+
+_NOTE:_ If two or more versions are for different Minecraft versions, but they have the same version number, then order them from the latest Minecraft version they support to the oldest Minecraft version they support.
 
 __TIP:__ When adding new versions, you can copy the previous version's manifest and just modify what has changed. This way you save time because most fields will be already filled in! ___Be careful to modify what has changed!!___
 
