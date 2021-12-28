@@ -5,8 +5,109 @@ _Read through everything before starting to make a manifest!_
 _mcVer_ = minecraft version <br>
 _mcVers_ = minecraft versions
 
-## Notes
+## Notes (TOMOVE)
 
 _NOTE:_ This file is a list of notes until we get to actually making the guide!
 
 _NOTE:_ If two or more versions are for different _mcVers_, but they have the same version number, then order them from the latest _mcVer_ they support to the oldest _mcVer_ they support.
+
+## Steps
+
+1. Creating the main manifest
+2. Adding the newest versions
+3. Adding the mod to the lookup table
+
+### Step One
+
+Main manifest template:
+
+```yaml
+manifestSpecVersion:
+publisher:
+iconUrls:
+  -
+status:
+updatedAlternatives:
+  - packageId:
+name:
+description:
+authors:
+  - name:
+home:
+source:
+issues:
+support:
+wiki:
+chats:
+  discord:
+  irc:
+  others:
+    - name:
+      url:
+versions:
+  - version:
+```
+
+### Step Two
+
+Version manifest template:
+
+```yaml
+- loaders:
+    -
+  minecraftVersions:
+    -
+  environment:
+    server:
+    client:
+  channel:
+  depends:
+    - packageId:
+      version:
+  bundles:
+    - packageId:
+      version:
+  breaks:
+    - packageId:
+      version:
+    - packageId:
+      version:
+  conflicts:
+  recommends:
+    - packageId:
+      version:
+  thirdPartyIds:
+    modrinth:
+    curseforge:
+  license:
+  fileType:
+  md5:
+  downloadPageUrls:
+    modrinth:
+    curseforge:
+    sourceControl:
+    others:
+  fileUrls:
+    modrinth:
+    curseforge:
+    sourceControl:
+    others:
+      - name:
+        url:
+```
+
+### Step Three
+
+Lookup table entry template:
+
+```yaml
+- id:
+  alternativeNames:
+    -
+  tags:
+    -
+  packages:
+    - packageId:
+      loaders:
+        -
+```
