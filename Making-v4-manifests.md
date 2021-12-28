@@ -2,7 +2,7 @@ _Read through everything before starting to make a manifest!_
 
 ## Terminology
 
-_mcVer_ = minecraft version
+_mcVer_ = minecraft version <br>
 _mcVers_ = minecraft versions
 
 ## Notes
