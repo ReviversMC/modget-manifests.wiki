@@ -1,0 +1,1 @@
+_Read through everything before starting to make a manifest!_
