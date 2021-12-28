@@ -13,11 +13,11 @@ _NOTE:_ If two or more versions are for different _mcVers_, but they have the sa
 
 ## Steps
 
-1. Creating the main manifest
+1. Creating the main manifest file
 2. Adding the newest versions
 3. Adding the mod to the lookup table
 
-### Step One
+### Step One: Creating the main manifest file
 
 Main manifest template:
 
@@ -48,7 +48,7 @@ versions:
   - version:
 ```
 
-### Step Two
+### Step Two: Adding the newest versions
 
 Version manifest template:
 
@@ -96,7 +96,7 @@ Version manifest template:
         url:
 ```
 
-### Step Three
+### Step Three: Adding the mod to the lookup table
 
 Lookup table entry template:
 
