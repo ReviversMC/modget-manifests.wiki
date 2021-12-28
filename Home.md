@@ -13,6 +13,8 @@ Welcome to the modget-manifests wiki!
 
 [Adding a mod to the v4 manifests [WIP]](/ReviversMC/modget-manifests/wiki/Adding-a-mod-to-the-v4-manifests)
 
+[Making v4 manifests [WIP]](/ReviversMC/modget-manifests/wiki/Making-v4-manifests)
+
 ### For maintainers
 
 [Checking a v4 pull request [WIP]](/ReviversMC/modget-manifests/wiki/Checking-a-v4-pull-request)
