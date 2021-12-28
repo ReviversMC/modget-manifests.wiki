@@ -1,12 +1,14 @@
+# Making v4 manifests
+
 _Read through everything before starting to make a manifest!_
 
 ## Terminology
 
 TODO
 
-## Notes (TOMOVE?)
+## Notes
 
-_NOTE:_ This file is a list of notes until we get to actually making the guide!
+_NOTE:_ This file is a Work In Progress (WIP)!
 
 ## Steps
 
