@@ -47,6 +47,10 @@ versions:
   - version:
 ```
 
+* `manifestSpecVersion`
+
+As we're making a v4.0 manifest, set this to `4.0`.
+
 ### Step Two: Adding the newest versions
 
 Version manifest template:
