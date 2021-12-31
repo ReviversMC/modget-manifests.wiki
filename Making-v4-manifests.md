@@ -51,6 +51,13 @@ versions:
 
 As we're making a v4.0 manifest, set this to `4.0`.
 
+* `publisher`
+
+Now, this is a little tricky.
+
+If there's an organisation on github, use that as the publisher.
+Else, choose the mods appropriate name from the modrinth, curseforge or github page. If it's the same name, pick that one (if they have different capitalisation, choose one without spaces and whatever you think is appropriate (or contact the author and ask them which is correct)).
+
 ### Step Two: Adding the newest versions
 
 Version manifest template:
