@@ -27,30 +27,30 @@ Main manifest schema:
 Main manifest template:
 
 ```yaml
-manifestSpecVersion:
-publisher:
+manifestSpecVersion: 
+publisher: 
 iconUrls:
-  -
-status:
+  - 
+status: 
 updatedAlternatives:
-  - packageId:
-name:
-description:
+  - packageId: 
+name: 
+description: 
 authors:
-  - name:
-home:
-source:
-issues:
-support:
-wiki:
+  - name: 
+home: 
+source: 
+issues: 
+support: 
+wiki: 
 chats:
-  discord:
-  irc:
+  discord: 
+  irc: 
   others:
-    - name:
-      url:
+    - name: 
+      url: 
 versions:
-  - version:
+  - version: 
 ```
 
 * `manifestSpecVersion`
@@ -76,46 +76,46 @@ Version manifest template:
 
 ```yaml
 - loaders:
-    -
+    - 
   minecraftVersions:
-    -
+    - 
   environment:
-    server:
-    client:
-  channel:
+    server: 
+    client: 
+  channel: 
   depends:
-    - packageId:
-      version:
+    - packageId: 
+      version: 
   bundles:
-    - packageId:
-      version:
+    - packageId: 
+      version: 
   breaks:
-    - packageId:
-      version:
-    - packageId:
-      version:
+    - packageId: 
+      version: 
   conflicts:
+    - packageId: 
+      version: 
   recommends:
-    - packageId:
-      version:
+    - packageId: 
+      version: 
   thirdPartyIds:
-    modrinth:
-    curseforge:
-  license:
-  fileType:
-  md5:
+    modrinth: 
+    curseforge: 
+  license: 
+  fileType: 
+  md5: 
   downloadPageUrls:
-    modrinth:
-    curseforge:
-    sourceControl:
-    others:
+    modrinth: 
+    curseforge: 
+    sourceControl: 
+    others: 
   fileUrls:
-    modrinth:
-    curseforge:
-    sourceControl:
+    modrinth: 
+    curseforge: 
+    sourceControl: 
     others:
-      - name:
-        url:
+      - name: 
+        url: 
 ```
 
 
@@ -134,13 +134,13 @@ Lookup table schema:
 Lookup table entry template:
 
 ```yaml
-- id:
+- id: 
   alternativeNames:
-    -
+    - 
   tags:
-    -
+    - 
   packages:
-    - packageId:
+    - packageId: 
       loaders:
-        -
+        - 
 ```
