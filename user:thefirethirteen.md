@@ -1,6 +1,6 @@
 # thefirethirteen
 
-### Maintainer of modget manifests <br>
+### Maintainer of modget-manifests <br>
 
 GitHub: <https://github.com/thefirethirteen> <br>
 
