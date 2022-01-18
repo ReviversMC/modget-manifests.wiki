@@ -1,3 +1,3 @@
-Maintainer of modget manifests
+Maintainer of modget manifests <br>
 
-Responsible for: all mods
+Responsible for: all mods <br>
