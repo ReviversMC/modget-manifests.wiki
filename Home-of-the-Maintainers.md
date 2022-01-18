@@ -6,4 +6,4 @@ List of maintainers:
 Other maintainers of modget that have to do with the manifests:
 
 - [NebelNidas](/ReviversMC/modget-manifests/wiki/user:NebelNidas)
-- [CloudOn9](/404)
+- [CloudOn9](/ReviversMC/modget-manifests/wiki/user:CloudOn9)
