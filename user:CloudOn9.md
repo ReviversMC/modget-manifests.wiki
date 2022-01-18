@@ -8,4 +8,4 @@ Has an important say in new specifications. <br>
 
 #### Also known as
 
-- CloudOn
+- Cloud
