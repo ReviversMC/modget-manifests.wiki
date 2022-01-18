@@ -1,4 +1,4 @@
 List of maintainers:
 
-- [TacoMonkey](/404)
+- [TacoMonkey](/ReviversMC/modget-manifests/wiki/user:TacoMonkey11)
 - [thefirethirteen](/404)
