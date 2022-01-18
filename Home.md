@@ -7,7 +7,7 @@
 # Other important links
 
 [Home of the Old Stuff [WIP]](/404) <br>
-[Home of the Maintainers [WIP]](/404) <br>
+[Home of the Maintainers [WIP]](/ReviversMC/modget-manifests/wiki/Home-of-the-Maintainers) <br>
 
 # Latest Release - v4.x info
 
