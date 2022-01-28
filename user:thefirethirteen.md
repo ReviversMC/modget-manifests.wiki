@@ -4,7 +4,9 @@
 
 GitHub: <https://github.com/thefirethirteen> <br>
 
-Responsible for: see [here](https://github.com/leservermods/administration/blob/main/mod_list.md) <br>
+Responsible for: 
+* [List of mods 1](https://github.com/leservermods/administration/blob/main/mod_list.md)
+* [List of mods 2](https://github.com/leservermods/others/blob/main/theserver2/mod_list.md)
 
 #### Also known as
 
